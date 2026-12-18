@@ -1,0 +1,13 @@
+<!-- add to /var/ossec/etc/rules/local_rules.xml on the Wazuh manager -->
+<group name="ocpp_xir_ml,">
+  <rule id="100400" level="10">
+    <decoded_as>json</decoded_as>
+    <field name="integration">ocpp_xir_ml</field>
+    <description>OCPP-XIR ML detector flagged a flow ($(verdict)) from $(src_ip)</description>
+  </rule>
+  <rule id="100401" level="12">
+    <if_sid>100400</if_sid>
+    <field name="verdict">known_attack</field>
+    <description>OCPP-XIR ML: known attack from $(src_ip):$(src_port)</description>
+  </rule>
+</group>

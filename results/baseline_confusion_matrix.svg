@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="625" height="465" viewBox="0 0 625 465">
+<rect width="625" height="465" fill="white"/>
+<g fill="#15242d" font-family="Arial, sans-serif">
+<text x="312" y="38" font-size="20" font-weight="bold" text-anchor="middle">OCPP ML: Combined detection</text>
+<text x="390" y="75" font-size="17" text-anchor="middle">Predicted label</text>
+<text x="275" y="108" font-size="15" text-anchor="middle">Normal</text>
+<text x="465" y="108" font-size="15" text-anchor="middle">Attack</text>
+<text x="32" y="205" font-size="17" transform="rotate(-90 32 205)" text-anchor="middle">Actual label</text>
+<text x="170" y="190" text-anchor="end" font-size="16">Normal</text>
+<text x="170" y="325" text-anchor="end" font-size="16">Attack</text>
+<rect x="185" y="122" width="180" height="125" rx="8" fill="#eef2f5" stroke="#87929c"/>
+<text x="275" y="177" text-anchor="middle" font-size="39" font-weight="bold">3</text>
+<text x="275" y="209" text-anchor="middle" font-size="16">TN</text>
+<rect x="375" y="122" width="180" height="125" rx="8" fill="#f6e9e9" stroke="#87929c"/>
+<text x="465" y="177" text-anchor="middle" font-size="39" font-weight="bold">6</text>
+<text x="465" y="209" text-anchor="middle" font-size="16">FP</text>
+<rect x="185" y="257" width="180" height="125" rx="8" fill="#f6e9e9" stroke="#87929c"/>
+<text x="275" y="312" text-anchor="middle" font-size="39" font-weight="bold">0</text>
+<text x="275" y="344" text-anchor="middle" font-size="16">FN</text>
+<rect x="375" y="257" width="180" height="125" rx="8" fill="#eef2f5" stroke="#87929c"/>
+<text x="465" y="312" text-anchor="middle" font-size="39" font-weight="bold">5</text>
+<text x="465" y="344" text-anchor="middle" font-size="16">TP</text>
+<text x="312" y="420" font-size="13" text-anchor="middle">Counts from held-out laboratory recordings, not training scores</text>
+</g></svg>

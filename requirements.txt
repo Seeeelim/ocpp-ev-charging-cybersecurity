@@ -1,0 +1,5 @@
+# Core machine-learning dependencies; add verified analyzer dependencies as needed.
+numpy
+pandas
+scikit-learn
+joblib

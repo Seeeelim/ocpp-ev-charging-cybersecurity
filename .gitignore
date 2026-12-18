@@ -1,0 +1,48 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+
+# Research raw data and runtime logs
+*.pcap
+*.pcapng
+*.pcap.INVALID
+*.log
+*.sqlite
+*.sqlite3
+*.db
+private/
+raw-data/
+pcaps/
+
+# Serialized objects, including potentially unsafe pickle bundles
+*.joblib
+*.pkl
+
+# VM disks and installation media
+*.vmdk
+*.vdi
+*.qcow2
+*.ova
+*.iso
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+INDEPENDENT ML EVALUATION
+Test PCAPs=11 | A4 runs=5 | NORMAL runs=6
+Flows scored=14 | Model SHA256=3ddb1184ae1fc78152c6f2cc6c3dd06df905c4c5d001b5352f5c9915aad2be11
+
+COMBINED, FLOW-LEVEL
+  Confusion matrix (rows actual Normal, Attack; columns predicted Normal, Attack):
+  [[3, 6], [0, 5]]
+  Accuracy=57.1%  Precision=45.5%  Recall=100.0%  F1=62.5%
+  Specificity=33.3%  FPR=66.7%
+
+KNOWN-ATTACK VERDICTS ONLY, FLOW-LEVEL
+  Confusion matrix (rows actual Normal, Attack; columns predicted Normal, Attack):
+  [[7, 2], [0, 5]]
+  Accuracy=85.7%  Precision=71.4%  Recall=100.0%  F1=83.3%
+  Specificity=77.8%  FPR=22.2%
+
+COMBINED, RUN-LEVEL
+  Confusion matrix (rows actual Normal, Attack; columns predicted Normal, Attack):
+  [[0, 6], [0, 5]]
+  Accuracy=45.5%  Precision=45.5%  Recall=100.0%  F1=62.5%
+  Specificity=0.0%  FPR=100.0%
+
+CAVEAT: A4 labels use controlled client IP for evaluation only. Validate attack logs. Do not mix training captures or overlapping portions of the same TCP connection into evaluation.

@@ -1,0 +1,6 @@
+Metric,Combined detector,Known-attack verdicts only
+Accuracy,57.1%,85.7%
+Precision,45.5%,71.4%
+Recall,100.0%,100.0%
+F1-score,62.5%,83.3%
+False-positive rate,66.7%,22.2%

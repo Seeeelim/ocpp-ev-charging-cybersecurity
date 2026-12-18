@@ -1,0 +1,8 @@
+OCPP GitHub Publication Kit
+
+Copy the *contents* of this kit into the existing local repository, preserving all source code files.
+The docs PDF is a reviewed copy of the provided report with the unfinished final-page placeholder removed and two baseline ML evaluation pages added.
+The screenshots are original embedded images extracted losslessly from the uploaded report (no crop).
+The repository source code, attack tools and rules are NOT included in this kit because they remain on the OCPP-CSMS VM.
+Do not upload raw packet captures, virtual machines, secrets, database dumps or unreviewed logs.
+Review all source files before publishing.
